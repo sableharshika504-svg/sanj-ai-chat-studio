@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Demo chat logic and editable content live in src/lib/demo-chat.ts; UI pieces in src/components/chat/ — keeps beginner edits in one obvious place.
+- Chat state is in-memory React state only (no storage) — matches the privacy note shown in the app.
+- Future AI calls must go through a server-side route with a provider adapter interface — keys never reach the browser.
